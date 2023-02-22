@@ -1,1 +1,1 @@
-[pytorch installation]()
+[pytorch installation](pytorch)
