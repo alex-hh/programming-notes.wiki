@@ -1,0 +1,1 @@
+Setup: https://rantahar.github.io/introduction-to-mpi/setup.html
