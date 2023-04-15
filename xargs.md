@@ -1,3 +1,7 @@
+To reuse a substitution inside a downstream command:
+https://unix.stackexchange.com/questions/500104/how-can-i-use-an-argument-from-xargs-to-evaluate-another-expression
+ls */uniref100_neighbourhood_90.fa | xargs -I MSA sh -c 'echo $(dirname MSA)'
+
 Most useful flags are -I, -n and -P:
 
 xargs is a command-line tool in Unix-based operating systems that is used to read items from standard input separated by lines, spaces, or other delimiters, and pass them as arguments to another command for further processing. xargs has several flags that can be used to modify its behavior and make it more powerful and flexible. Here are some of the most useful flags in xargs:
