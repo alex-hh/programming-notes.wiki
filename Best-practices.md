@@ -1,0 +1,1 @@
+Look at pytorch lightning repos for an example - everything in a src dir etc.
