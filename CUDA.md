@@ -5,6 +5,9 @@ certain packages (torch_sparse, torch_scatter demand exact match between pytorch
 
 (On workstation I had had 11.6 compiled pytorch but nvcc showing cuda version 11.1)
 
+nvcc shows toolkit version; smi shows driver version.
+
+
 ## Installing cuda toolkit
 
 https://docs.nvidia.com/cuda/cuda-installation-guide-linux/#pre-installation-actions
