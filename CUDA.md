@@ -7,3 +7,6 @@ certain packages (torch_sparse, torch_scatter demand exact match between pytorch
 
 ## Installing cuda toolkit
 
+https://docs.nvidia.com/cuda/cuda-installation-guide-linux/#pre-installation-actions
+
+use deb version
